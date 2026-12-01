@@ -1,0 +1,36 @@
+# Local virtual environments
+.venv/
+venv/
+.validation-clone/
+.validation-env/
+.audit-run/
+.env
+.env.*
+!.env.example
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Notebook and editor artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Local ChromaDB, model/cache, and generated runtime data
+/data/
+/chroma/
+/.cache/
+/models/
+/huggingface/
+*.sqlite3
+*.db
+
+# OS/editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

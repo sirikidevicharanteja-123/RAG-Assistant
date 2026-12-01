@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: novatech-grounded-rag
+    runtime: python
+    buildCommand: pip install -r requirements-app.txt
+    startCommand: uvicorn app:api --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health

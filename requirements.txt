@@ -1,0 +1,4 @@
+-r requirements-app.txt
+langgraph>=0.2,<2.0
+notebook>=7.0,<8.0
+pytest>=8.0,<10.0
